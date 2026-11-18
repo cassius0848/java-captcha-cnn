@@ -1,0 +1,4 @@
+difficulty,samples,correct_characters,correct_sequences,character_accuracy,sequence_accuracy,average_inference_ms
+EASY,1000,3998,998,0.999500,0.998000,0.6660
+MEDIUM,1000,3995,995,0.998750,0.995000,0.6647
+HARD,1000,3955,955,0.988750,0.955000,0.6594

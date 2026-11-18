@@ -1,0 +1,8 @@
+seed=20261118
+bestEpoch=7
+bestValidationSequenceAccuracy=0.995
+samplesPerEpoch=10000
+batchSize=64
+validationSamples=600
+trainingMixture=20% easy,60% medium,20% hard
+split=8000 training codes,1000 validation codes,1000 test codes; seed 20261118
